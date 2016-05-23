@@ -1,0 +1,20 @@
+Artefacts
+~~~~~~~~~
+
+.. code:: bash
+
+    $ sbt ";parser/assembly;runner/universal:packageBin"
+    $ mkdir release-{VERSION}
+    $ cp runner/target/universal/gnparser-{VERSION}.zip ./release-{VERSION}
+    $ cp parser/target/scala-2.11/gnparser-assembly-{VERSION}.jar ./release-{VERSION}
+
+Upload release-{VERSION} contents to `gnparser releases <https://github.com/GlobalNamesArchitecture/gnparser/releases>`_
+
+Docker
+~~~~~~
+
+.. code:: bash
+
+    $ docker login # login to docker-hub as there is no way to do it in sbt
+    $ sbt ";set dockerUpdateLatest in runner := true ;runner/docker:publish"
+
