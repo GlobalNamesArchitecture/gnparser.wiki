@@ -8,14 +8,33 @@ Sonatype Release
 Github Release
 ~~~~~~~~~~~~~~
 
+Assembly artefacts:
+
 .. code:: bash
 
     $ sbt ";parser/assembly;runner/universal:packageBin"
-    $ mkdir release-{VERSION}
-    $ cp runner/target/universal/gnparser-{VERSION}.zip ./release-{VERSION}
-    $ cp parser/target/scala-2.11/gnparser-assembly-{VERSION}.jar ./release-{VERSION}
+    $ export GNPARSER_VERSION=0.3.2 # parser current version
 
-Upload release-{VERSION} contents to `gnparser releases <https://github.com/GlobalNamesArchitecture/gnparser/releases>`_
+Optionally copy to local folder:
+
+.. code:: bash
+
+    $ mkdir release-${GNPARSER_VERSION}
+    $ cp ./runner/target/universal/gnparser-${GNPARSER_VERSION}.zip ./release-${GNPARSER_VERSION}
+    $ cp ./parser/target/scala-2.11/gnparser-assembly-${GNPARSER_VERSION}.jar ./release-${GNPARSER_VERSION}
+
+Upload release-${GNPARSER_VERSION} contents to `gnparser releases <https://github.com/GlobalNamesArchitecture/gnparser/releases>`_ with `github-release <https://github.com/aktau/github-release>`_:
+
+.. code:: bash
+
+    $ github-release release --user GlobalNamesArchitecture --repo gnparser \
+        --name release-${GNPARSER_VERSION} --tag release-${GNPARSER_VERSION}
+    $ github-release upload --user GlobalNamesArchitecture --repo gnparser \
+        --tag release-${GNPARSER_VERSION} --name gnparser-assembly-${GNPARSER_VERSION}.jar \
+        --file ./parser/target/scala-2.11/gnparser-assembly-${GNPARSER_VERSION}.jar
+    $ github-release upload --user GlobalNamesArchitecture --repo gnparser \
+        --tag release-${GNPARSER_VERSION} --name gnparser-${GNPARSER_VERSION}.zip \
+        --file ./runner/target/universal/gnparser-${GNPARSER_VERSION}.zip
 
 Docker
 ~~~~~~
