@@ -8,6 +8,8 @@ Sonatype Release
 Github Release
 ~~~~~~~~~~~~~~
 
+**Update** READMEs, create ``git tag``, push to upstream.
+
 Assembly artefacts:
 
 .. code:: bash
