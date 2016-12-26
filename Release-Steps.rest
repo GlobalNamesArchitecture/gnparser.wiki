@@ -3,7 +3,7 @@ Sonatype Release
 
 ``sbt ";+ parser/publishSigned ;sonatypeRelease"``
 
-Manually:
+Manually (obsolete):
 
 1. ``sbt "+ parser/publishSigned"``
 2. close and then release repos at https://oss.sonatype.org/#stagingRepositories 
