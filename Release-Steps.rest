@@ -1,6 +1,10 @@
 Sonatype Release
 ~~~~~~~~~~~~~~~~
 
+``sbt ";+ parser/publishSigned ;sonatypeRelease"``
+
+Manually:
+
 1. ``sbt "+ parser/publishSigned"``
 2. close and then release repos at https://oss.sonatype.org/#stagingRepositories 
 3. check artefacts at Sonatype index: https://oss.sonatype.org/content/repositories/releases/org/globalnames/
