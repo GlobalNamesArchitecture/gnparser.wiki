@@ -33,6 +33,7 @@ Upload ``release-${GNPARSER_VERSION}`` contents to `gnparser releases <https://g
 
 .. code:: bash
 
+    $ export GITHUB_TOKEN=<<<YOUR_TOKEN>>>
     $ github-release release --user GlobalNamesArchitecture --repo gnparser \
         --name release-${GNPARSER_VERSION} --tag release-${GNPARSER_VERSION} \
         --description "$(cat CHANGELOG.md | head -n $(expr `grep -n 'Version 0.' CHANGELOG.md | cut -f1 -d: | sed -n 2p` - 2) | tail -n+4)"
