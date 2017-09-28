@@ -6,11 +6,11 @@ You should tune environment according to http://www.joescii.com/2014/02/24/oss-s
 Sonatype Release
 ~~~~~~~~~~~~~~~~
 
-``sbt ";+ parser/publishSigned ;sonatypeRelease"``
+``sbt -Drelease ";+ parser/publishSigned ;sonatypeRelease"``
 
 Manually (obsolete):
 
-1. ``sbt "+ parser/publishSigned"``
+1. ``sbt -Drelease "+ parser/publishSigned"``
 2. close and then release repos at https://oss.sonatype.org/#stagingRepositories 
 3. check artefacts at Sonatype index: https://oss.sonatype.org/content/repositories/releases/org/globalnames/
 
