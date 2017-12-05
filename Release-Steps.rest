@@ -10,7 +10,7 @@ Sonatype Release
 
 Manually (obsolete):
 
-1. ``sbt -Drelease "+ parser/publishSigned"``
+1. ``sbt -Drelease=true "+ parser/publishSigned"``
 2. close and then release repos at https://oss.sonatype.org/#stagingRepositories 
 3. check artefacts at Sonatype index: https://oss.sonatype.org/content/repositories/releases/org/globalnames/
 
