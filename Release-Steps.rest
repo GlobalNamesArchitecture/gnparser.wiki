@@ -3,6 +3,10 @@ Prerequisite
 
 You should tune environment according to http://www.joescii.com/2014/02/24/oss-scala-starter-kit/
 
+Update version strings: 
+
+``replace "0.4.2" "0.4.3" -- README.rst examples/spark/README.rst build.sbt .circleci/config.yml``
+
 Sonatype Release
 ~~~~~~~~~~~~~~~~
 
