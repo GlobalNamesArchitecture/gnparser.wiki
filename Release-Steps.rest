@@ -27,7 +27,7 @@ Assembly artefacts:
 
 .. code:: bash
 
-    $ sbt ";parser/assembly;runner/universal:packageBin"
+    $ sbt -Drelease=true ";parser/assembly;runner/universal:packageBin"
     $ export GNPARSER_VERSION=0.3.2 # parser current version
 
 Optionally copy to local folder:
