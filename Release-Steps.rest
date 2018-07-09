@@ -21,6 +21,8 @@ Manually (obsolete):
 Github Release
 ~~~~~~~~~~~~~~
 
+Filter GitHub issues with `is:issue is:closed closed:>2017-12-6` to find out which issues were closed since the last release. **Update** the CHANGELOG.
+
 **Update** READMEs, create ``git tag``, push to upstream.
 
 Assembly artefacts:
